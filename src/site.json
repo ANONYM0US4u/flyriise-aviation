@@ -1,0 +1,245 @@
+{
+  "brand": {
+    "name": "SkyBridge India",
+    "shortName": "SkyBridge",
+    "tagline": "Step Into The Sky",
+    "descriptor": "Aviation & hospitality training",
+    "positioning": "Aviation and hospitality training institute in Barrackpore, Kolkata.",
+    "logo": {
+      "mark": "/assets/logo/skybridge-logo-alpha-512.png",
+      "wedding": null,
+      "favicon32": "/assets/logo/favicon-32.png",
+      "appleTouch": "/assets/logo/apple-touch-icon.png"
+    }
+  },
+  "domain": {
+    "url": "https://skybridgeindia.info",
+    "locale": "en_IN"
+  },
+  "contact": {
+    "phone": {
+      "display": "+91 84209 94153",
+      "href": "tel:+918420994153"
+    },
+    "whatsapp": {
+      "number": "917595952320",
+      "display": "+91 75959 52320"
+    },
+    "email": {
+      "display": "info@skybridgeindia.info",
+      "href": "mailto:info@skybridgeindia.info"
+    },
+    "address": {
+      "lines": [
+        "199 Barasat Road",
+        "P.O. Nona Chandan Purkur",
+        "Barrackpore, North 24 Parganas",
+        "West Bengal, India"
+      ],
+      "locality": "Barrackpore",
+      "region": "West Bengal",
+      "country": "IN"
+    },
+    "mapQuery": "199 Barasat Road, P.O. Nona Chandan Purkur, Barrackpore, North 24 Parganas, West Bengal"
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/",
+      "key": "home"
+    },
+    {
+      "label": "Courses",
+      "href": "/courses/",
+      "key": "courses"
+    },
+    {
+      "label": "Admissions",
+      "href": "/admissions/",
+      "key": "admissions"
+    },
+    {
+      "label": "Placements",
+      "href": "/placements/",
+      "key": "placements"
+    },
+    {
+      "label": "About",
+      "href": "/about/",
+      "key": "about"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/",
+      "key": "contact"
+    }
+  ],
+  "courses": [
+    {
+      "slug": "cabin-crew-training",
+      "name": "Cabin Crew Training",
+      "short": "Cabin Crew",
+      "duration": "6 months",
+      "image": "/assets/stock/course-cabin.jpg",
+      "blurb": "Safety procedures, in-flight service and grooming for the cabin crew selection process."
+    },
+    {
+      "slug": "air-hostess-training",
+      "name": "Diploma in Air Hostess Training",
+      "short": "Air Hostess",
+      "duration": "6 months",
+      "image": "/assets/stock/course-airhostess.jpg",
+      "blurb": "Cabin hospitality, styling, voice and passenger care with interview preparation built in."
+    },
+    {
+      "slug": "airport-management",
+      "name": "Diploma in Airport Management",
+      "short": "Airport Management",
+      "duration": "3 months",
+      "image": "/assets/stock/course-airport.jpg",
+      "blurb": "Check-in, baggage, boarding and disruption handling across terminal and airline operations."
+    },
+    {
+      "slug": "airport-utility-ground-ops",
+      "name": "Airport Utility & Ground Staff Operations",
+      "short": "Ground Staff",
+      "duration": "On request",
+      "image": "/assets/stock/course-groundops.jpg",
+      "blurb": "Airside and terminal work: baggage, equipment, safety compliance and shift coordination."
+    },
+    {
+      "slug": "hospitality-management",
+      "name": "Hospitality Management",
+      "short": "Hospitality",
+      "duration": "On request",
+      "image": "/assets/stock/course-hospitality.jpg",
+      "blurb": "Front office, food and beverage service, guest relations and professional presence."
+    }
+  ],
+  "waMessages": {
+    "generic": "Hi, I would like to know more about the courses at SkyBridge India.",
+    "courses": "Hi, I would like details of the courses, fees and upcoming batch dates at SkyBridge India.",
+    "admissions": "Hi, I would like to know the admission process and the documents required for SkyBridge India.",
+    "placements": "Hi, I would like to know about placement assistance and recent placements at SkyBridge India.",
+    "about": "Hi, I would like to know more about SkyBridge India and the campus at Barrackpore.",
+    "contact": "Hi, I would like to speak to someone at the SkyBridge India admissions desk.",
+    "legal": "Hi, I have a question about admissions at SkyBridge India.",
+    "cabin-crew-training": "Hi, I am interested in the Cabin Crew Training course (6 months). Please share fees and the next batch date.",
+    "air-hostess-training": "Hi, I am interested in the Diploma in Air Hostess Training (6 months). Please share fees and the next batch date.",
+    "airport-management": "Hi, I am interested in the Diploma in Airport Management (3 months). Please share fees and the next batch date.",
+    "airport-utility-ground-ops": "Hi, I am interested in Airport Utility & Ground Staff Operations. Please share fees and the next batch date.",
+    "hospitality-management": "Hi, I am interested in Hospitality Management. Please share fees and the next batch date."
+  },
+  "pages": [
+    {
+      "path": "/",
+      "out": "index.html",
+      "content": "home.html",
+      "nav": "home",
+      "title": "SkyBridge India — Cabin Crew, Airport & Hospitality Training in Barrackpore, Kolkata",
+      "description": "Five career-focused aviation and hospitality programmes in Barrackpore, Kolkata. Cabin crew, airport management, ground staff and hospitality training with grooming, safety, service and interview preparation."
+    },
+    {
+      "path": "/courses/",
+      "out": "courses/index.html",
+      "content": "courses.html",
+      "nav": "courses",
+      "title": "Courses — SkyBridge India, Barrackpore",
+      "description": "Compare all five SkyBridge India programmes: duration, eligibility and the role each one prepares you for."
+    },
+    {
+      "path": "/courses/cabin-crew-training/",
+      "out": "courses/cabin-crew-training/index.html",
+      "content": "course.html",
+      "nav": "courses",
+      "course": "cabin-crew-training",
+      "title": "Cabin Crew Training — 6 Months — SkyBridge India",
+      "description": "A six-month cabin crew programme covering aviation safety, in-flight service, grooming and airline selection practice at SkyBridge India, Barrackpore."
+    },
+    {
+      "path": "/courses/air-hostess-training/",
+      "out": "courses/air-hostess-training/index.html",
+      "content": "course.html",
+      "nav": "courses",
+      "course": "air-hostess-training",
+      "title": "Diploma in Air Hostess Training — 6 Months — SkyBridge India",
+      "description": "Six months of cabin hospitality, grooming, voice and passenger care with interview preparation at SkyBridge India, Barrackpore."
+    },
+    {
+      "path": "/courses/airport-management/",
+      "out": "courses/airport-management/index.html",
+      "content": "course.html",
+      "nav": "courses",
+      "course": "airport-management",
+      "title": "Diploma in Airport Management — 3 Months — SkyBridge India",
+      "description": "A three-month airport management diploma covering check-in, baggage, boarding, disruption handling and aviation security awareness."
+    },
+    {
+      "path": "/courses/airport-utility-ground-ops/",
+      "out": "courses/airport-utility-ground-ops/index.html",
+      "content": "course.html",
+      "nav": "courses",
+      "course": "airport-utility-ground-ops",
+      "title": "Airport Utility & Ground Staff Operations — SkyBridge India",
+      "description": "Airside and terminal ground operations training: baggage and equipment handling, safety compliance and shift coordination."
+    },
+    {
+      "path": "/courses/hospitality-management/",
+      "out": "courses/hospitality-management/index.html",
+      "content": "course.html",
+      "nav": "courses",
+      "course": "hospitality-management",
+      "title": "Hospitality Management — SkyBridge India",
+      "description": "Hospitality foundations, front office, food and beverage service and guest relations with grooming and interview preparation."
+    },
+    {
+      "path": "/admissions/",
+      "out": "admissions/index.html",
+      "content": "admissions.html",
+      "nav": "admissions",
+      "title": "Admissions — How to Apply — SkyBridge India",
+      "description": "How admission works at SkyBridge India: eligibility, the documents to bring, how to book a campus visit and the questions families ask most."
+    },
+    {
+      "path": "/placements/",
+      "out": "placements/index.html",
+      "content": "placements.html",
+      "nav": "placements",
+      "title": "Placements & Career Paths — SkyBridge India",
+      "description": "The roles SkyBridge India training prepares you for, and students who have moved into them."
+    },
+    {
+      "path": "/about/",
+      "out": "about/index.html",
+      "content": "about.html",
+      "nav": "about",
+      "title": "About SkyBridge India — Barrackpore, Kolkata",
+      "description": "SkyBridge India is an aviation and hospitality training institute at Barrackpore, North 24 Parganas, training students for cabin crew, airport and hospitality roles."
+    },
+    {
+      "path": "/contact/",
+      "out": "contact/index.html",
+      "content": "contact.html",
+      "nav": "contact",
+      "title": "Contact & Campus Visit — SkyBridge India, Barrackpore",
+      "description": "Call, WhatsApp or visit the SkyBridge India campus at 199 Barasat Road, Barrackpore, North 24 Parganas, West Bengal."
+    },
+    {
+      "path": "/legal/",
+      "out": "legal/index.html",
+      "content": "legal.html",
+      "nav": "legal",
+      "title": "Privacy, Terms & Refunds — SkyBridge India",
+      "description": "How SkyBridge India handles enquiry data, the terms of admission, and the refund and cancellation policy."
+    },
+    {
+      "path": "/thank-you/",
+      "out": "thank-you/index.html",
+      "content": "thank-you.html",
+      "nav": "none",
+      "noindex": true,
+      "title": "Thank You — SkyBridge India",
+      "description": "Your enquiry has been received. The SkyBridge India admissions desk will call you back within one working day."
+    }
+  ]
+}

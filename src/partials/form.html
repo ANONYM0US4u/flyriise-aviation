@@ -1,0 +1,38 @@
+<form class="js-lead-form" name="enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you/" data-wa="{{WA:generic}}">
+        <input type="hidden" name="form-name" value="enquiry">
+        <p class="hp" aria-hidden="true"><label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <div class="field">
+          <label>Full name
+            <input type="text" name="name" placeholder="Your name" required autocomplete="name">
+          </label>
+        </div>
+        <div class="field--half">
+          <div class="field">
+            <label>Phone
+              <input type="tel" name="phone" placeholder="10-digit mobile" required autocomplete="tel" inputmode="tel">
+            </label>
+          </div>
+          <div class="field">
+            <label>Email
+              <input type="email" name="email" placeholder="you@email.com" autocomplete="email">
+            </label>
+          </div>
+        </div>
+        <div class="field">
+          <label>Course interested in
+            <select name="course">
+              <option value="">Select a programme</option>
+{{COURSE_OPTIONS}}
+              <option>Not sure yet</option>
+            </select>
+          </label>
+        </div>
+        <div class="field">
+          <label>Anything we should know? <span class="field__opt">(optional)</span>
+            <input type="text" name="message" placeholder="e.g. I finished 12th in 2025">
+          </label>
+        </div>
+        <button class="btn btn--gold btn--block" type="submit">Request a callback</button>
+        <p class="lead-card__fine">Or WhatsApp us on <a href="{{WA:generic}}">{{WA_DISPLAY}}</a>. We reply within one working day.</p>
+        <p class="form-error" role="alert" hidden>We could not send that just now. Please call <a href="{{PHONE_HREF}}">{{PHONE_DISPLAY}}</a> or message us on <a href="{{WA:generic}}">WhatsApp</a>.</p>
+      </form>

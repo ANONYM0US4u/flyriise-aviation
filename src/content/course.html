@@ -1,0 +1,88 @@
+<section class="page-head">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span>/</span><a href="/courses/">Courses</a><span>/</span><span>{{COURSE_SHORT}}</span>
+    </nav>
+    <p class="eyebrow">{{COURSE_KICKER}}</p>
+    <h1>{{COURSE_NAME}}</h1>
+    <p>{{COURSE_SUMMARY}}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container course-layout">
+    <div class="prose">
+      <div class="course-banner">
+        <img src="{{COURSE_IMAGE}}" alt="{{COURSE_IMAGE_ALT}}" width="1200" height="675" decoding="async">
+      </div>
+
+      <h2>What this programme covers</h2>
+      {{COURSE_OVERVIEW}}
+
+      <h2>The modules</h2>
+      <ol class="mods">
+        {{COURSE_MODULES}}
+      </ol>
+
+      <h2>Where it can lead</h2>
+      <ul class="ticks">
+        {{COURSE_PATHWAYS}}
+      </ul>
+
+      <h2>Who it suits</h2>
+      <ul class="ticks">
+        {{COURSE_ELIGIBILITY}}
+      </ul>
+
+      <p class="note-flag">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+        <span>{{COURSE_SCREENING}}</span>
+      </p>
+
+      <h2>Questions we get asked</h2>
+      <div class="faq faq--inline">
+        {{COURSE_FAQS}}
+      </div>
+    </div>
+
+    <aside class="course-aside">
+      <div class="facts">
+        <div class="facts__head">
+          <h2>{{COURSE_SHORT}}</h2>
+          <p>{{COURSE_CODE}} · Aviation &amp; hospitality</p>
+        </div>
+        <dl>
+          <dt>Duration</dt><dd>{{COURSE_DURATION}}</dd>
+          <dt>Entry</dt><dd>{{COURSE_ENTRY}}</dd>
+          <dt>Format</dt><dd>{{COURSE_MODE}}</dd>
+          <dt>Campus</dt><dd>Barrackpore, Kolkata</dd>
+        </dl>
+        <div class="facts__cta">
+          <button class="btn btn--gold btn--block js-enquire">Request a callback</button>
+          <a class="btn btn--outline-dark btn--block" href="{{COURSE_WA}}" target="_blank" rel="noopener">Ask on WhatsApp</a>
+          <p class="facts__fine">Fees, instalments and the next batch date are confirmed at counselling.</p>
+        </div>
+      </div>
+
+      <div class="aside-note">
+        <h3>Still comparing?</h3>
+        <p>See all five programmes side by side — duration, entry requirement and the role each one prepares you for.</p>
+        <a class="link-arrow" href="/courses/">Compare programmes <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="final">
+  <div class="container final__in">
+    <span class="eyebrow" style="color:var(--gold-light)">Next step</span>
+    <h2>Talk to admissions about {{COURSE_SHORT}}.</h2>
+    <p>Ask about eligibility, the next batch date and what the fees cover. Enquiries are answered by phone, WhatsApp or the form, whichever is easier for you.</p>
+    <div class="final__actions">
+      <button class="btn btn--gold js-enquire">Enquire Now</button>
+      <a class="btn btn--outline" href="{{COURSE_WA}}" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      <a class="btn btn--outline" href="{{PHONE_HREF}}">Call {{PHONE_DISPLAY}}</a>
+    </div>
+    <p class="final__note">Placement assistance provided. Employment is decided by recruiting organisations.</p>
+  </div>
+</section>
