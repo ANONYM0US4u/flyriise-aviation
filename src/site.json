@@ -4,7 +4,7 @@
     "shortName": "SkyBridge",
     "tagline": "Step Into The Sky",
     "descriptor": "Aviation & hospitality training",
-    "positioning": "Aviation and hospitality training institute in Barrackpore, Kolkata.",
+    "positioning": "Aviation and hospitality training institute in Kaikhali, Kolkata.",
     "logo": {
       "mark": "/assets/logo/skybridge-logo-alpha-512.png",
       "wedding": null,
@@ -18,29 +18,30 @@
   },
   "contact": {
     "phone": {
-      "display": "+91 84209 94153",
-      "href": "tel:+918420994153"
+      "display": "+91 75959 52320",
+      "href": "tel:+917595952320"
     },
     "whatsapp": {
       "number": "917595952320",
       "display": "+91 75959 52320"
     },
     "email": {
-      "display": "skybridgeindia.info@gmail.com",
-      "href": "mailto:skybridgeindia.info@gmail.com"
+      "display": "info.skybridgeindia@gmail.com",
+      "href": "mailto:info.skybridgeindia@gmail.com"
     },
     "address": {
       "lines": [
-        "199 Barasat Road",
-        "P.O. Nona Chandan Purkur",
-        "Barrackpore, North 24 Parganas",
-        "West Bengal, India"
+        "1st Floor, Millenia, 641 VIP Road",
+        "Ramkrishna Pally, Kaikhali",
+        "Kolkata, West Bengal 700052",
+        "India"
       ],
-      "locality": "Barrackpore",
+      "locality": "Kolkata",
       "region": "West Bengal",
+      "postalCode": "700052",
       "country": "IN"
     },
-    "mapQuery": "199 Barasat Road, P.O. Nona Chandan Purkur, Barrackpore, North 24 Parganas, West Bengal"
+    "mapQuery": "Millenia, 641 VIP Road, Ramkrishna Pally, Kaikhali, Kolkata 700052"
   },
   "nav": [
     {
@@ -121,7 +122,7 @@
     "courses": "Hi, I would like details of the courses, fees and upcoming batch dates at SkyBridge India.",
     "admissions": "Hi, I would like to know the admission process and the documents required for SkyBridge India.",
     "placements": "Hi, I would like to know about placement assistance and recent placements at SkyBridge India.",
-    "about": "Hi, I would like to know more about SkyBridge India and the campus at Barrackpore.",
+    "about": "Hi, I would like to know more about SkyBridge India and the campus at Kaikhali.",
     "contact": "Hi, I would like to speak to someone at the SkyBridge India admissions desk.",
     "legal": "Hi, I have a question about admissions at SkyBridge India.",
     "cabin-crew-training": "Hi, I am interested in the Cabin Crew Training course (6 months). Please share fees and the next batch date.",
@@ -136,15 +137,15 @@
       "out": "index.html",
       "content": "home.html",
       "nav": "home",
-      "title": "SkyBridge India — Cabin Crew, Airport & Hospitality Training in Barrackpore, Kolkata",
-      "description": "Five career-focused aviation and hospitality programmes in Barrackpore, Kolkata. Cabin crew, airport management, ground staff and hospitality training with grooming, safety, service and interview preparation."
+      "title": "SkyBridge India — Cabin Crew, Airport & Hospitality Training in Kaikhali, Kolkata",
+      "description": "Five career-focused aviation and hospitality programmes in Kaikhali, Kolkata. Cabin crew, airport management, ground staff and hospitality training with grooming, safety, service and interview preparation."
     },
     {
       "path": "/courses/",
       "out": "courses/index.html",
       "content": "courses.html",
       "nav": "courses",
-      "title": "Courses — SkyBridge India, Barrackpore",
+      "title": "Courses — SkyBridge India, Kaikhali",
       "description": "Compare all five SkyBridge India programmes: duration, eligibility and the role each one prepares you for."
     },
     {
@@ -154,7 +155,7 @@
       "nav": "courses",
       "course": "cabin-crew-training",
       "title": "Cabin Crew Training — 6 Months — SkyBridge India",
-      "description": "A six-month cabin crew programme covering aviation safety, in-flight service, grooming and airline selection practice at SkyBridge India, Barrackpore."
+      "description": "A six-month cabin crew programme covering aviation safety, in-flight service, grooming and airline selection practice at SkyBridge India, Kaikhali."
     },
     {
       "path": "/courses/air-hostess-training/",
@@ -163,7 +164,7 @@
       "nav": "courses",
       "course": "air-hostess-training",
       "title": "Diploma in Air Hostess Training — 6 Months — SkyBridge India",
-      "description": "Six months of cabin hospitality, grooming, voice and passenger care with interview preparation at SkyBridge India, Barrackpore."
+      "description": "Six months of cabin hospitality, grooming, voice and passenger care with interview preparation at SkyBridge India, Kaikhali."
     },
     {
       "path": "/courses/airport-management/",
@@ -213,16 +214,16 @@
       "out": "about/index.html",
       "content": "about.html",
       "nav": "about",
-      "title": "About SkyBridge India — Barrackpore, Kolkata",
-      "description": "SkyBridge India is an aviation and hospitality training institute at Barrackpore, North 24 Parganas, training students for cabin crew, airport and hospitality roles."
+      "title": "About SkyBridge India — Kaikhali, Kolkata",
+      "description": "SkyBridge India is an aviation and hospitality training institute at Kaikhali, Kolkata, training students for cabin crew, airport and hospitality roles."
     },
     {
       "path": "/contact/",
       "out": "contact/index.html",
       "content": "contact.html",
       "nav": "contact",
-      "title": "Contact & Campus Visit — SkyBridge India, Barrackpore",
-      "description": "Call, WhatsApp or visit the SkyBridge India campus at 199 Barasat Road, Barrackpore, North 24 Parganas, West Bengal."
+      "title": "Contact & Campus Visit — SkyBridge India, Kaikhali",
+      "description": "Call, WhatsApp or visit the SkyBridge India campus at 641 VIP Road, Kaikhali, Kolkata 700052."
     },
     {
       "path": "/legal/",

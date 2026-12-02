@@ -39,6 +39,7 @@ function schemaFor(site, page) {
       streetAddress: site.contact.address.lines[0],
       addressLocality: site.contact.address.locality,
       addressRegion: site.contact.address.region,
+      postalCode: site.contact.address.postalCode,
       addressCountry: site.contact.address.country,
     },
   };
