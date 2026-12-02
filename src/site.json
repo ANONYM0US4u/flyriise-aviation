@@ -6,7 +6,7 @@
     "descriptor": "Aviation & hospitality training",
     "positioning": "Aviation and hospitality training institute in Kaikhali, Kolkata.",
     "logo": {
-      "mark": "/assets/logo/skybridge-logo-alpha-512.png",
+      "mark": "/assets/logo/skybridge-logo-128.png",
       "wedding": null,
       "favicon32": "/assets/logo/favicon-32.png",
       "appleTouch": "/assets/logo/apple-touch-icon.png"
@@ -41,7 +41,8 @@
       "postalCode": "700052",
       "country": "IN"
     },
-    "mapQuery": "Millenia, 641 VIP Road, Ramkrishna Pally, Kaikhali, Kolkata 700052"
+    "mapQuery": "Millenia, 641 VIP Road, Ramkrishna Pally, Kaikhali, Kolkata 700052",
+    "mapCoords": "22.632678,88.434355"
   },
   "nav": [
     {

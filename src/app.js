@@ -100,8 +100,8 @@
       '<div style="width:52px;height:52px;border-radius:50%;background:#EAF7F1;display:grid;place-items:center;margin:0 auto 16px">' +
       '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#12805C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg></div>' +
       '<h3 style="font-size:18px;margin-bottom:8px">Enquiry received</h3>' +
-      '<p style="font-size:14px;color:#4A5A70;line-height:1.6">A counsellor will call you within one working day. For anything urgent, WhatsApp us on ' +
-      '<a href="' + (form.dataset.wa || '#') + '" style="color:#A9853F;font-weight:600">WhatsApp</a>.</p>';
+      '<p style="font-size:14px;color:#4C5563;line-height:1.6">A counsellor will call you within one working day. For anything urgent, WhatsApp us on ' +
+      '<a href="' + (form.dataset.wa || '#') + '" style="color:#8A6730;font-weight:600">WhatsApp</a>.</p>';
     form.replaceWith(wrap);
     wrap.setAttribute('role', 'status');
     wrap.setAttribute('tabindex', '-1');

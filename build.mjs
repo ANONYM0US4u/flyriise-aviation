@@ -170,6 +170,7 @@ async function main() {
     EMAIL_HREF: site.contact.email.href,
     ADDRESS_LINES: site.contact.address.lines.map((l) => esc(l)).join("<br>"),
     MAP_QUERY: encodeURIComponent(site.contact.mapQuery),
+    MAP_COORDS: encodeURIComponent(site.contact.mapCoords),
     COURSE_CARDS: courseCards(courses),
     COURSE_OPTIONS: courses.map((c) => `              <option>${esc(c.name)}</option>`).join("\n"),
   };
