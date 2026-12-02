@@ -1,4 +1,5 @@
 import { readFile, writeFile, mkdir, cp, rm } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -141,6 +142,9 @@ async function main() {
   const site = JSON.parse(await read(join(SRC, "site.json")));
   const courses = JSON.parse(await read(join(SRC, "data", "courses.json")));
   const layout = await read(join(SRC, "layout.html"));
+  const cssText = await read(join(SRC, "styles.css"));
+  const jsText = await read(join(SRC, "app.js"));
+  const assetV = createHash("sha1").update(cssText).update(jsText).digest("hex").slice(0, 10);
 
   const partial = (name) => read(join(SRC, "partials", name));
 
@@ -171,6 +175,7 @@ async function main() {
     ADDRESS_LINES: site.contact.address.lines.map((l) => esc(l)).join("<br>"),
     MAP_QUERY: encodeURIComponent(site.contact.mapQuery),
     MAP_COORDS: encodeURIComponent(site.contact.mapCoords),
+    ASSET_V: assetV,
     COURSE_CARDS: courseCards(courses),
     COURSE_OPTIONS: courses.map((c) => `              <option>${esc(c.name)}</option>`).join("\n"),
   };
@@ -259,8 +264,8 @@ async function main() {
   await writeFile(join(OUT, "404.html"), notFoundHtml, "utf8");
 
   await mkdir(join(OUT, "assets"), { recursive: true });
-  await writeFile(join(OUT, "assets", "app.css"), await read(join(SRC, "styles.css")), "utf8");
-  await writeFile(join(OUT, "assets", "app.js"), await read(join(SRC, "app.js")), "utf8");
+  await writeFile(join(OUT, "assets", "app.css"), cssText, "utf8");
+  await writeFile(join(OUT, "assets", "app.js"), jsText, "utf8");
 
   for (const dir of ["stock", "placements", "logo", "fonts"]) {
     await cp(join(ROOT, "assets", dir), join(OUT, "assets", dir), { recursive: true });
