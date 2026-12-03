@@ -1,16 +1,14 @@
 <!-- ============ HERO ============ -->
 <section class="hero">
-  <div class="hero__bg">
-    <img src="/assets/stock/hero.jpg" alt="Cabin crew trainee walking through an airport terminal at golden hour" fetchpriority="high">
-  </div>
+  <div class="hero__mark" aria-hidden="true"></div>
   <div class="container hero__in">
-    <div>
-      <div class="hero__eyebrow"><span class="dot"></span> Admissions open · Kaikhali, Kolkata</div>
+    <div class="hero__copy">
+      <div class="hero__eyebrow"><span class="hero__rule"></span> Admissions open · Kaikhali, Kolkata</div>
       <h1>Cabin crew, airport and <em>hospitality</em> training built around real jobs.</h1>
       <p class="hero__sub">Five career-focused programmes taught by trainers from the industry. Grooming, safety, service and interview preparation run through every track — so you walk into a selection panel already knowing the job.</p>
       <div class="hero__actions">
         <button class="btn btn--gold js-enquire">
-          Enquire Now
+          Enquire now
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </button>
         <a class="btn btn--outline" href="{{WA:courses}}" target="_blank" rel="noopener">
@@ -18,23 +16,19 @@
           WhatsApp us
         </a>
       </div>
-      <div class="hero__points">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg> 10+2 entry</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg> Placement assistance</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg> Campus in Kaikhali</span>
-      </div>
+      <p class="hero__foot"><span>10+2 entry</span><span>Placement assistance</span><span>Five programmes</span></p>
     </div>
 
-    <div class="lead-card">
-      <div class="lead-card__head">
+    <aside class="hero__desk" aria-labelledby="desk-title">
+      <div class="hero__desk-head">
         <div>
-          <h3>Get free career guidance</h3>
-          <p class="lead-card__note">A counsellor calls you back within one working day.</p>
+          <span class="hero__desk-kicker">Admissions desk</span>
+          <p id="desk-title">Tell us where you are. A counsellor calls back within one working day.</p>
         </div>
-        <span class="lead-card__badge">Free</span>
+        <span class="hero__desk-badge">Free</span>
       </div>
       {{FORM}}
-    </div>
+    </aside>
   </div>
 </section>
 
