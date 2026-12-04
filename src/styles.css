@@ -545,7 +545,7 @@ table{border-collapse:collapse;width:100%}
   .logos__cell{height:84px;padding:14px}
   .logos__cell:nth-child(4n){border-right:1px solid var(--line)}
   .logos__cell:nth-child(2n){border-right:0}
-  .logos__cell img{max-height:38px}
+  .logos__cell img{max-height:38px;filter:none;opacity:1}
   .dest{grid-template-columns:1fr 1fr}
   .chip{padding:15px 12px 15px 0;font-size:12.5px}
   .section{padding-block:clamp(52px,9vw,72px)}
@@ -592,6 +592,10 @@ table{border-collapse:collapse;width:100%}
   .modal{padding:0}
   .modal__panel{width:100%;max-height:100vh;min-height:100dvh;border-radius:0}
   .final__actions .btn,.thanks__actions .btn{width:100%}
+}
+
+@media (hover:none){
+  .logos__cell img{filter:none;opacity:1}
 }
 
 @media (prefers-reduced-motion:reduce){
