@@ -148,7 +148,7 @@ async function main() {
 
   const partial = (name) => read(join(SRC, "partials", name));
 
-  const [utilityTpl, headerTpl, mobilenavTpl, mobilebarTpl, modalTpl, footerTpl, formTpl, courseTpl] =
+  const [utilityTpl, headerTpl, mobilenavTpl, mobilebarTpl, modalTpl, footerTpl, formTpl, courseTpl, proofTpl] =
     await Promise.all([
       partial("utility.html"),
       partial("header.html"),
@@ -158,6 +158,7 @@ async function main() {
       partial("footer.html"),
       partial("form.html"),
       read(join(SRC, "content", "course.html")),
+      partial("proof.html"),
     ]);
 
   const globalTokens = {
@@ -198,12 +199,14 @@ async function main() {
 
   const formHtml = applyTokens(formTpl);
   const modalHtml = applyTokens(modalTpl, { FORM: formHtml });
+  const proofHtml = applyTokens(proofTpl);
 
   const basePartials = {
     UTILITY: applyTokens(utilityTpl),
     FOOTER: applyTokens(footerTpl),
     MOBILEBAR: applyTokens(mobilebarTpl),
     MODAL: modalHtml,
+    PROOF: proofHtml,
   };
 
   const written = [];
@@ -216,7 +219,7 @@ async function main() {
     const extraTokens = page.course ? courseTokens(page.courseData, site) : {};
     const nav = navHtml(site.nav, page.nav);
 
-    const body = applyTokens(template, { ...extraTokens, FORM: formHtml });
+    const body = applyTokens(template, { ...extraTokens, FORM: formHtml, PROOF: proofHtml });
 
     const html = applyTokens(layout, {
       ...basePartials,
