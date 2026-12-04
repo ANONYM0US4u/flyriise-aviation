@@ -267,7 +267,7 @@ async function main() {
   await writeFile(join(OUT, "assets", "app.css"), cssText, "utf8");
   await writeFile(join(OUT, "assets", "app.js"), jsText, "utf8");
 
-  for (const dir of ["stock", "placements", "logo", "fonts"]) {
+  for (const dir of ["stock", "placements", "logo", "fonts", "partners"]) {
     await cp(join(ROOT, "assets", dir), join(OUT, "assets", dir), { recursive: true });
   }
 
