@@ -273,7 +273,7 @@ table{border-collapse:collapse;width:100%}
 .campus__map iframe{width:100%;height:100%;min-height:420px;border:0;filter:grayscale(.2) contrast(1.02)}
 .campus__card{--pad:clamp(22px,2.6vw,32px);display:flex;flex-direction:column;padding:var(--pad);background:#fff;border:1px solid var(--line);border-radius:3px}
 .campus__photo{margin:calc(-1 * var(--pad)) calc(-1 * var(--pad)) 22px;overflow:hidden}
-.campus__photo img{width:100%;height:170px;object-fit:cover;filter:saturate(.9)}
+.campus__photo img{width:100%;height:200px;object-fit:cover;filter:saturate(.9)}
 .campus__card h3{font-size:1.45rem;margin:4px 0 16px}
 .campus__rows{display:grid;margin-bottom:22px}
 .campus__row{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line)}

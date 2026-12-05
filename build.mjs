@@ -177,6 +177,7 @@ async function main() {
     MAP_QUERY: encodeURIComponent(site.contact.mapQuery),
     MAP_COORDS: encodeURIComponent(site.contact.mapCoords),
     ASSET_V: assetV,
+    PARTNER_V: "2",
     COURSE_CARDS: courseCards(courses),
     COURSE_OPTIONS: courses.map((c) => `              <option>${esc(c.name)}</option>`).join("\n"),
   };
@@ -270,7 +271,7 @@ async function main() {
   await writeFile(join(OUT, "assets", "app.css"), cssText, "utf8");
   await writeFile(join(OUT, "assets", "app.js"), jsText, "utf8");
 
-  for (const dir of ["stock", "placements", "logo", "fonts", "partners"]) {
+  for (const dir of ["stock", "placements", "logo", "fonts", "partners", "campus"]) {
     await cp(join(ROOT, "assets", dir), join(OUT, "assets", dir), { recursive: true });
   }
 
